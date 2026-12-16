@@ -224,7 +224,7 @@ const ParticleBanner = () => {
       setWebglSupported(false);
       return;
     }
-
+    
     const resizeRenderer = () => {
       const width = containerRef.current.clientWidth;
       const height = containerRef.current.clientHeight;

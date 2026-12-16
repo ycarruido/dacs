@@ -20,8 +20,8 @@ function HomePage() {
         <meta name="robots" content="index" />
       </Head>
 
-      {/* <Globe /> */}
-      <ParticleBanner />
+       <Globe /> *
+      {/*<ParticleBanner />/}
 
       {/* <Hero /> */}
       
